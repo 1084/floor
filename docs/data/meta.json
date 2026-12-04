@@ -4,13 +4,13 @@
     1,
     2
   ],
-  "builtAt": "2026-12-04T00:20:15.336Z",
+  "builtAt": "2026-12-04T00:58:31.368Z",
   "members": 539,
-  "votes": 1651,
+  "votes": 1652,
   "house": 701,
-  "senate": 950,
+  "senate": 951,
   "nominate": 538,
-  "bills": 535,
+  "bills": 536,
   "billsWithSummary": 476,
   "sources": {
     "legislators": "https://github.com/unitedstates/congress-legislators",
