@@ -4,14 +4,14 @@
     1,
     2
   ],
-  "builtAt": "2026-12-23T20:08:38.278Z",
+  "builtAt": "2026-12-24T00:36:34.666Z",
   "members": 537,
   "votes": 1744,
   "house": 745,
   "senate": 999,
   "nominate": 537,
   "bills": 573,
-  "billsWithSummary": 505,
+  "billsWithSummary": 506,
   "sources": {
     "legislators": "https://github.com/unitedstates/congress-legislators",
     "voteview": "https://voteview.com/data",
